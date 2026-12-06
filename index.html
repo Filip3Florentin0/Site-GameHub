@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GameHub - Descubra jogos incríveis, explore categorias e monte sua biblioteca favorita.">
+
+    <title>GameHub | Portal de Jogos</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="#" class="logo">
+                GAME<span>HUB</span>
+            </a>
+
+            <nav class="nav-menu">
+                <a href="#inicio">Início</a>
+                <a href="#catalogo">Jogos</a>
+                <a href="#favoritos">Favoritos</a>
+            </nav>
+
+            <a href="#catalogo" class="header-button">
+                Explorar jogos
+            </a>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="inicio">
+            <div class="container hero-content">
+
+                <span class="hero-tag">SEU UNIVERSO GAMER</span>
+
+                <h1>
+                    DESCUBRA SEU
+                    <span>NOVO JOGO</span>
+                    FAVORITO.
+                </h1>
+
+                <p>
+                    Explore diversos jogos, descubra novos universos
+                    e monte sua própria coleção.
+                </p>
+
+                <a href="#catalogo" class="hero-button">
+                    Explorar catálogo
+                </a>
+
+            </div>
+        </section>
+
+        <section class="catalog container" id="catalogo">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">EXPLORE</span>
+                    <h2>Catálogo de jogos</h2>
+                </div>
+
+                <p>Encontre sua próxima aventura.</p>
+            </div>
+
+            <div class="filters">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Pesquisar jogos..."
+                >
+
+                <select id="genreFilter">
+                    <option value="todos">Todos os gêneros</option>
+                    <option value="acao">Ação</option>
+                    <option value="aventura">Aventura</option>
+                    <option value="terror">Terror</option>
+                    <option value="rpg">RPG</option>
+                    <option value="corrida">Corrida</option>
+                </select>
+
+            </div>
+
+            <div class="game-grid" id="gameGrid">
+                <!-- Os jogos serão adicionados pelo JavaScript -->
+            </div>
+
+        </section>
+
+        <section class="favorites container" id="favoritos">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">SUA COLEÇÃO</span>
+                    <h2>Jogos favoritos</h2>
+                </div>
+            </div>
+
+            <div class="game-grid" id="favoritesGrid">
+                <!-- Os favoritos serão adicionados pelo JavaScript -->
+            </div>
+
+            <p id="emptyFavorites">
+                Você ainda não adicionou nenhum jogo aos favoritos.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <h2>GAME<span>HUB</span></h2>
+            <p>Seu universo gamer em um só lugar.</p>
+            <p class="copyright">
+                © 2026 GameHub - Projeto desenvolvido com HTML, CSS e JavaScript.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
